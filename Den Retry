@@ -1,0 +1,12 @@
+.expanding-box {
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  padding: .5rem;
+  max-width: 275px; /* Limits desktop width */
+  width: 100%;       /* Ensures it fills mobile screen */
+  margin: 3px auto;
+}
+
+.content {
+  padding-top: 10px;
+}
